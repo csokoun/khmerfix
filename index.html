@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+  <meta charset="UTF-8">
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+  <style>
+    body { font-family: "Khmer OS", "Khmer UI", sans-serif; padding: 12px; font-size: 14px; }
+    button { width: 100%; padding: 8px; margin: 6px 0; cursor: pointer; }
+    select { width: 100%; padding: 6px; margin: 4px 0 8px; }
+    .opt { display: flex; align-items: center; gap: 6px; margin: 8px 0; }
+    hr { margin: 14px 0; border: none; border-top: 1px solid #ddd; }
+    #status { margin-top: 10px; color: #333; }
+  </style>
+</head>
+<body>
+  <h3>កែបញ្ហា Khmer Justify</h3>
+  <label class="opt">
+    <input type="checkbox" id="onlyJustified">
+    <span>ប្រើតែកថាខណ្ឌដែលកំណត់ជា Justify</span>
+  </label>
+  <button id="fixSel">ដាក់ចំណុចបំបែក (កថាខណ្ឌដែលជ្រើស)</button>
+  <button id="fixDoc">ដាក់ចំណុចបំបែក (ទាំងឯកសារ)</button>
+  <button id="undoDoc">លុបចំណុចបំបែក (ទាំងឯកសារ)</button>
+  <hr>
+  <label for="fontSelect">ជ្រើសរើស Font ខ្មែរ៖</label>
+  <select id="fontSelect">
+    <option value="Khmer OS">Khmer OS</option>
+    <option value="Khmer OS System">Khmer OS System</option>
+    <option value="Khmer OS Battambang">Khmer OS Battambang</option>
+    <option value="Khmer MEF2">Khmer MEF2</option>
+    <option value="Khmer UI">Khmer UI</option>
+    <option value="Battambang">Battambang</option>
+  </select>
+  <button id="applyFont">អនុវត្ត Font ទៅកថាខណ្ឌខ្មែរ</button>
+  <p id="status"></p>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
